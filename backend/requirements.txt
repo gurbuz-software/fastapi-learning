@@ -1,0 +1,15 @@
+# FastAPI - Modern, hızlı (yüksek performanslı) web API framework'ü
+fastapi>=0.104.1
+
+# Uvicorn - ASGI server, FastAPI uygulamasını çalıştırmak için gerekli
+uvicorn[standard]>=0.24.0
+
+# Pydantic - Veri doğrulama ve serileştirme için (Python 3.13 uyumlu sürüm)
+pydantic>=2.10.0
+
+# SQLite3 - Python ile beraber gelir, ama açık yazdık
+# sqlite3 - Built-in Python modülü, ayrıca kurulum gerektirmez
+
+# Ek kütüphaneler (opsiyonel)
+# python-multipart - Form verilerini işlemek için (şimdilik gerekli değil)
+# python-multipart==0.0.6
