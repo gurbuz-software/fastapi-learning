@@ -48,11 +48,11 @@ Bu proje **Vue.js** (frontend) ve **FastAPI** (backend) teknolojilerini öğrenm
 - Node.js 16+
 - npm veya yarn
 
-### 1. Projeyi Klonlayın/İndirin
+### 1. Projeyi Klonlayın
 ```bash
 # Bu projeyi bilgisayarınıza indirin
-git clone <proje-url>
-cd fastapi-learning-project
+git clone https://github.com/gurbuz-software/fastapi-learning.git
+cd fastapi-learning
 ```
 
 ### 2. Backend Kurulumu
@@ -61,12 +61,11 @@ cd fastapi-learning-project
 cd backend
 
 # Python sanal ortamı oluşturun
-python -m venv venv
+python3 -m venv venv
 
-# Sanal ortamı aktifleştirin (Windows)
-venv\\Scripts\\activate
-# veya macOS/Linux için:
-source venv/bin/activate
+# Sanal ortamı aktifleştirin
+source venv/bin/activate  # macOS/Linux
+# venv\Scripts\activate   # Windows
 
 # Gerekli paketleri yükleyin
 pip install -r requirements.txt
@@ -86,11 +85,12 @@ npm install
 ### Backend'i Çalıştırın
 ```bash
 cd backend
+source venv/bin/activate
 python main.py
 ```
 Backend http://localhost:8000 adresinde çalışacak.
 
-API dokümantasyonu: http://localhost:8000/docs
+📊 **API Dokümantasyonu**: http://localhost:8000/docs
 
 ### Frontend'i Çalıştırın
 ```bash
